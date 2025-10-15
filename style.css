@@ -1,0 +1,63 @@
+.cell{
+    height: 80px;
+    width: 80px;
+    border: 2px solid #03045e;
+    box-shadow: 0 0 0 2px #03045e;
+    font-size: 45px;
+    line-height: auto;
+    
+}
+
+#mainGrid{
+    
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: 240px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#mainBox{
+    
+    text-align: center;
+    font-family: vanila, cursive;
+    height: 500px;
+    width: 500px;
+    background: linear-gradient( #bde0fe 100%);
+    border-radius: 10px;
+    color: 03045e;
+    
+}
+
+button{
+    margin-top: 10px;
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    background-color: 03045e;
+    color: white;
+}
+
+#CurrentPlayer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+p{
+    font-size: 25px;
+    color: red;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #a2d2ff;
+    background-position: center;
+    background-size: cover;
+}
